@@ -9,14 +9,14 @@
 使用支持 WebGL 2 的桌面版 Chrome 或 Edge，打开硬件加速。电脑上安装 Python 3 后，在终端运行以下命令。
 
 ```bash
-git clone https://github.com/LJM-lucky/fuji-gale.git
-cd fuji-gale
+git clone https://github.com/LJM-lucky/Horizon-Tokyo-6.git
+cd Horizon-Tokyo-6
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
 打开 [本地游戏页面](http://127.0.0.1:8000/index.html)，点击「进入自由驾驶」解锁声音。按住 **W** 起步，轻点 **A / D** 调整路线。退出时在终端按 **Ctrl + C** 停止服务。
 
-也可以只下载 [index.html](https://raw.githubusercontent.com/LJM-lucky/fuji-gale/main/index.html)，在文件所在目录运行上面的 Python 命令。无需安装 npm 或构建项目。**运行时需要联网**，浏览器从 jsDelivr 加载固定版本的 Three.js 0.170.0 及其官方扩展。文档截图不参与游戏运行。
+也可以只下载 [index.html](https://raw.githubusercontent.com/LJM-lucky/Horizon-Tokyo-6/main/index.html)，在文件所在目录运行上面的 Python 命令。无需安装 npm 或构建项目。**运行时需要联网**，浏览器从 jsDelivr 加载固定版本的 Three.js 0.170.0 及其官方扩展。文档截图不参与游戏运行。
 
 ## 玩法
 
