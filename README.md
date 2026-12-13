@@ -4,6 +4,12 @@
 
 ![黄昏的富士山、樱花公路与红色跑车，Chrome 实机截图](docs/fuji.jpg)
 
+## 开发提示词
+
+[下载完整提示词（Word）](https://github.com/LJM-lucky/Horizon-Tokyo-6/raw/refs/heads/main/docs/HORIZON_TOKYO_6_prompt.docx) · [查看仓库中的原文件](docs/HORIZON_TOKYO_6_prompt.docx)
+
+文档记录了最初的开发要求，涵盖渲染、车辆建模、驾驶物理、动态天气、电影演出和音效。实际玩法与操作请参考下方说明。
+
 ## 快速开始
 
 使用支持 WebGL 2 的桌面版 Chrome 或 Edge，打开硬件加速。电脑上安装 Python 3 后，在终端运行以下命令。
